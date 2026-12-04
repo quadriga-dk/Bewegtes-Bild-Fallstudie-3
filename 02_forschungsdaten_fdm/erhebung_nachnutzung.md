@@ -42,6 +42,14 @@ Data Dumps sind große bereitgestellte Datenmengen, die von einem Computersystem
 :class: hinweis, dropdown
 Eine API (Application Programming Interface) ist eine Programmierschnittstelle zwischen verschiedenen Softwareanwendungen. Sie ermöglicht die automatisierte Kommunikation zwischen Programmen, um Daten oder Funktionen auszutauschen, also eine Form der "Maschine-zu-Maschine"-Kommunikation. Über APIs können Entwickler:innen auf Inhalte, Daten oder Dienste anderer Systeme zugreifen und diese in eigene Anwendungen integrieren {cite}`Poggel_2025`.
 ```
+
+````{margin}
+```{admonition} Siehe auch:
+:class: seealso
+Mehr Informationen zum Thema SPARQL gibt es in unserer <a href="https://quadriga-dk.github.io/Tabelle-Fallstudie-2/sparql/SPARQL.html" class="external-link" target="_blank">QUADRIGA Fallstudie: "Offene Daten im urbanen Raum: Datenportale, Metadaten und die Datenabfrage mit SPARQL"</a>
+```
+````
+
 * Ebenso bietet beispielsweise das Portal <a href="https://www.wikidata.org/wiki/Wikidata:Main_Page" class="external-link" target="_blank">Wikidata</a> mittels eines <a href="https://query.wikidata.org/" class="external-link" target="_blank">SPARQL-Endpoints</a> semantische Abfragen an. Anleitungen und Abfragebeispiele sind in den Dokumentationen der Seite zu finden. 
 
 ```{figure} ../assets/02_forschungsdaten_fdm/abb_k02_sparql_abfrage.png
