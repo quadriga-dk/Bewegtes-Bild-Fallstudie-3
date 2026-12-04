@@ -13,7 +13,7 @@ kernelspec:
 # 🏆Selbsttest: Wissen und Praxis
 
 ````{admonition} Wie nutze ich den Selbsttest?
-:class: hinweis, dropdown
+:class: hinweis
 Diese Übungsaufgaben dienen Ihrer Selbsteinschätzung und helfen Ihnen, das im Kapitel Gelernte auf neue Fälle anzuwenden - nicht, Formulierungen aus dem Kapitel wiederzuerkennen.
 
 Sie können die Fragen in beliebiger Reihenfolge bearbeiten und die Beantwortung auch mehrfach versuchen.
@@ -25,7 +25,7 @@ Sie können die Fragen in beliebiger Reihenfolge bearbeiten und die Beantwortung
 
 Es erfolgt keine Bewertung oder Speicherung Ihrer Ergebnisse.
 
-**Geschätzte Zeit**: XX Minuten
+**Geschätzte Zeit**: 30 Minuten
 
 Viel Erfolg!
 ````

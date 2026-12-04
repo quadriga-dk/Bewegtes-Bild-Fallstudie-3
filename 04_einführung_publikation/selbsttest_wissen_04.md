@@ -14,7 +14,7 @@ kernelspec:
 # 🏆Selbsttest: Wissen und Praxis
 
 ````{admonition} Wie nutze ich den Selbsttest?
-:class: hinweis, dropdown
+:class: hinweis
 Dieser Selbsttest verzichtet bewusst auf reine Wissensabfragen. Stattdessen werden Ihnen Situationen und Fallbeispiele präsentiert, die Sie mithilfe der im Kapitel erlernten Konzepte durchdenken und einordnen sollen. Es geht darum, Prinzipien auf neue Konstellationen zu übertragen – nicht darum, Textpassagen wiederzuerkennen.
 
 Die Aufgaben sind in drei Schwierigkeitsstufen gegliedert: **Einsteiger:in**, **Fortgeschritten** und **Vertiefung**.
@@ -26,7 +26,7 @@ Die Aufgaben sind in drei Schwierigkeitsstufen gegliedert: **Einsteiger:in**, **
 
 Es erfolgt keine Bewertung oder Speicherung Ihrer Ergebnisse.
 
-**Geschätzte Zeit**: XX Minuten
+**Geschätzte Zeit**: 30 Minuten
 
 Viel Erfolg!
 ````
