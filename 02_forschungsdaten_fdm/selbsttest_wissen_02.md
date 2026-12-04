@@ -238,7 +238,7 @@ quiz2.create_matching_quiz(
     title="Ordnen Sie die folgenden Forschungsszenarien der jeweils passenden Art der Nachnutzung zu:",
     descriptions=[
         "Vorhandene Annotationsdaten zu Kamerabewegungen werden genutzt, um eine neue Fragestellung zu Bewegungsmustern zu untersuchen",
-        "Zwei bestehende Filmkorpora werden gegenübergestellt, um Lücken in der Repräsentation weiblicher Regisseurinnen aufzudecken",
+        "Zwei bestehende Filmkorpora werden gegenübergestellt, um Lücken in der Repräsentation von Regisseurinnen aufzudecken",
         "Metadaten aus mehreren offenen Filmdatenbanken werden zusammengeführt, um ein neues, angereichertes Datenregister zu erstellen",
         "Ein bestehendes OER-Tutorial zu Annotationstools wird als Übungsmaterial in einem Seminar eingesetzt"
     ],
