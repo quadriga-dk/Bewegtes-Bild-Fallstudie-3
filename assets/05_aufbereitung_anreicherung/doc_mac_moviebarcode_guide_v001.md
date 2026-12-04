@@ -12,6 +12,11 @@ Um FFmpeg und ImageMagick zu installieren, benutzen wir Homebrew. Homebrew ist e
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
+```{admonition} Hinweis für Apple-Silicon-Macs (M1/M2/M3)
+:class: important
+Auf Macs mit Apple-Silicon-Prozessor wird Homebrew unter `/opt/homebrew` installiert, **nicht** unter `/usr/local` wie auf Intel-Macs. Nach der Installation gibt Homebrew im Terminal einen Hinweis aus, mit dem der Pfad zur aktuellen Shell-Konfiguration hinzugefügt werden kann. Führen Sie diesen Befehl aus, bevor Sie fortfahren, und öffnen Sie anschließend ein neues Terminalfenster. Ob Ihr Mac einen Apple-Silicon- oder Intel-Prozessor verwendet, können Sie unter **Apple-Menü > Über diesen Mac** nachsehen.
+```
+
 ### 3.1.2. Installation von FFmpeg und ImageMagick
 
 FFmpeg ist ein freies Multimedia-Framework, das wir benutzen werden, um einzelne Frames aus einer Videodatei zu extrahieren. Diese Frames werden anschließend mit dem freien Bildbearbeitungsprogramm ImageMagick zum fertigen MovieBarcode kombiniert.
