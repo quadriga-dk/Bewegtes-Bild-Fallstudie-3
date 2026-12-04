@@ -24,7 +24,7 @@ align: center
 width: 75%
 name: filmportal
 ---
-Screenshot aus dem Eintrag von <a href="https://www.filmportal.de/film/der-schatz-im-silbersee_6d6757dfa66a4e418d85cd27f5fd8f89" class="external-link" target="_blank">filmportal.de</a> zu *Der Schatz im Silbersee* (R: Harald Reinl, BRD, YUG, FRA 1992)
+Screenshot aus dem Eintrag von <a href="https://www.filmportal.de/film/der-schatz-im-silbersee_6d6757dfa66a4e418d85cd27f5fd8f89" class="external-link" target="_blank">filmportal.de</a> zu *Der Schatz im Silbersee* (R: Harald Reinl, BRD, YUG, FRA 1962)
 ```
 
 Genauer heißt es in einem Ausschnitt der Beschreibung:
